@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#101014">
+    <meta name="description" content="Ragnarok SAMP Mobile Official Update Server">
+
+    <title>Ragnarok SAMP Mobile</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background:
+                radial-gradient(
+                    ellipse at 50% 35%,
+                    rgba(105, 35, 48, 0.20),
+                    transparent 55%
+                ),
+                #101014;
+            color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            width: 100%;
+            padding: 24px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(255,255,255,0.07);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 15px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .brand-icon {
+            width: 38px;
+            height: 38px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #81505A;
+            border-radius: 10px;
+            color: #E7B69F;
+            font-size: 23px;
+            font-family: Georgia, serif;
+        }
+
+        .online {
+            color: #79DCA1;
+            font-size: 11px;
+            letter-spacing: 1px;
+            border: 1px solid rgba(121,220,161,0.25);
+            background: rgba(121,220,161,0.07);
+            padding: 9px 14px;
+            border-radius: 30px;
+        }
+
+        main {
+            flex: 1;
+            width: 100%;
+            max-width: 900px;
+            margin: auto;
+            padding: 80px 24px;
+            text-align: center;
+        }
+
+        .eyebrow {
+            color: #C18B78;
+            font-size: 11px;
+            letter-spacing: 5px;
+            margin-bottom: 24px;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-size: clamp(42px, 9vw, 76px);
+            letter-spacing: 5px;
+            line-height: 1.1;
+        }
+
+        h1 span {
+            display: block;
+            color: #D5A36A;
+            font-size: 0.48em;
+            letter-spacing: 9px;
+            margin-top: 18px;
+        }
+
+        .description {
+            margin: 28px auto;
+            max-width: 480px;
+            color: #A5A1A5;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .server-label {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 12px 20px;
+            border: 1px solid rgba(193,139,120,0.3);
+            border-radius: 30px;
+            color: #E0B6A5;
+            background: rgba(105,35,48,0.15);
+            font-size: 10px;
+            letter-spacing: 2px;
+        }
+
+        .divider {
+            width: 65px;
+            height: 1px;
+            background: #87515B;
+            margin: 55px auto;
+        }
+
+        .status-card {
+            max-width: 520px;
+            margin: auto;
+            padding: 25px;
+            background: rgba(255,255,255,0.035);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 14px;
+            text-align: left;
+        }
+
+        .status-card h2 {
+            color: #D5A36A;
+            font-family: Georgia, serif;
+            font-size: 18px;
+            font-weight: normal;
+            margin-bottom: 20px;
+        }
+
+        .status-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 13px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+            font-size: 12px;
+        }
+
+        .status-row:last-child {
+            border-bottom: none;
+        }
+
+        .status-row span:first-child {
+            color: #89858C;
+        }
+
+        .status-row span:last-child {
+            color: #E4E0E3;
+            text-align: right;
+        }
+
+        .available {
+            color: #79DCA1 !important;
+        }
+
+        footer {
+            padding: 25px;
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.07);
+            color: #77717A;
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 20px;
+            }
+
+            .brand {
+                font-size: 12px;
+                letter-spacing: 1px;
+            }
+
+            main {
+                padding: 65px 20px;
+            }
+
+            .status-card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">
+            <div class="brand-icon">R</div>
+            RAGNAROK
+        </div>
+
+        <div class="online">● ONLINE</div>
+    </header>
+
+    <main>
+        <div class="eyebrow">WELCOME TO</div>
+
+        <h1>
+            RAGNAROK
+            <span>SAMP MOBILE</span>
+        </h1>
+
+        <p class="description">
+            Your journey. Your world. Your legacy.
+            <br>
+            Experience the world of San Andreas Multiplayer.
+        </p>
+
+        <div class="server-label">
+            OFFICIAL UPDATE SERVER
+        </div>
+
+        <div class="divider"></div>
+
+        <section class="status-card">
+            <h2>Server Information</h2>
+
+            <div class="status-row">
+                <span>Website status</span>
+                <span class="available">Available</span>
+            </div>
+
+            <div class="status-row">
+                <span>Platform</span>
+                <span>GitHub Pages</span>
+            </div>
+
+            <div class="status-row">
+                <span>Project</span>
+                <span>Ragnarok SAMP Mobile</span>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        © 2026 RAGNAROK SAMP MOBILE
+        <br><br>
+        ALL RIGHTS RESERVED
+    </footer>
+
+</body>
+</html>
