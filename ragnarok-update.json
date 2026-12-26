@@ -1,0 +1,11 @@
+{
+  "versionCode": 1,
+  "versionName": "0.1.0",
+  "downloadUrl": "https://github.com/zakkyfaizal278-boop/ragnarok-samp-server/releases/download/v0.1.0/Ragnarok-SAMP-Mobile-v0.1.0.apk",
+  "sha256": "c42d089454ea9b48d05ad969b99f840492944d7e3380b15073a6c28b9dd0bb6a",
+  "minSdk": 24,
+  "supportedAbis": [
+    "arm64-v8a"
+  ],
+  "releaseNotes": "Initial release of Ragnarok SAMP Mobile."
+}
